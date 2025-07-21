@@ -1,8 +1,8 @@
 # Initial tasks after open source release
 - [x] Configure CODEOWNERS ([commit](https://github.com/Samsung/OpenSCP-Java/commit/f09089fe22768758d76a46f8ee1fffc77f5a5c03))
 - [ ] Documentation
-	- [ ] Port HLD diagram
-	- [ ] Store rendered JavaDocs
+	- [ ] Port HLD diagram ([#1](/Samsung/OpenSCP-Java/issues/1))
+	- [ ] Store rendered JavaDocs ([#2](/Samsung/OpenSCP-Java/issues/2))
 - [ ] Review project for inconsistencies for average reader
 - [ ] Make first release
 - [ ] Configure CI
