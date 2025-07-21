@@ -1,4 +1,4 @@
-Initial tasks after open source release:
+# Initial tasks after open source release
 - [x] Configure CODEOWNERS ([commit](https://github.com/Samsung/OpenSCP-Java/commit/f09089fe22768758d76a46f8ee1fffc77f5a5c03))
 - [ ] Documentation
 	- [ ] Port HLD diagram
