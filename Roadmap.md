@@ -1,1 +1,12 @@
-TBD
+Initial tasks after open source release:
+- [x] Configure CODEOWNERS ([commit](https://github.com/Samsung/OpenSCP-Java/commit/f09089fe22768758d76a46f8ee1fffc77f5a5c03))
+- [ ] Documentation
+	- [ ] Port HLD diagram
+	- [ ] Store rendered JavaDocs
+- [ ] Review project for inconsistencies for average reader
+- [ ] Make first release
+- [ ] Configure CI
+- [ ] Create project avatar
+- [ ] Secure repository using GitHub tools - [link](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories#secure-your-repository)
+- [ ] Investigate & configure relevant badges - [example project](https://github.com/Samsung/LPVS), [example tool](https://shields.io/) 
+- [ ] Investigate [LPVS](https://github.com/Samsung/LPVS) repository for more practices
