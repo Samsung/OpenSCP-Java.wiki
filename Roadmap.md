@@ -1,7 +1,7 @@
 # Initial tasks after open source release
 - [x] Configure CODEOWNERS ([commit](https://github.com/Samsung/OpenSCP-Java/commit/f09089fe22768758d76a46f8ee1fffc77f5a5c03))
 - [x] Port documentation ([#1](/Samsung/OpenSCP-Java/issues/1), [#2](/Samsung/OpenSCP-Java/issues/2))
-- [ ] Fix minor inconsistencies ([#5](/Samsung/OpenSCP-Java/issues/5), [#6](/Samsung/OpenSCP-Java/issues/6), [#7](/Samsung/OpenSCP-Java/issues/7), [#8](/Samsung/OpenSCP-Java/issues/8), [#9](/Samsung/OpenSCP-Java/issues/9))
+- [x] Fix minor inconsistencies ([#5](/Samsung/OpenSCP-Java/issues/5), [#6](/Samsung/OpenSCP-Java/issues/6), [#7](/Samsung/OpenSCP-Java/issues/7), [#8](/Samsung/OpenSCP-Java/issues/8), [#9](/Samsung/OpenSCP-Java/issues/9))
 - [ ] Make first release
 - [ ] Configure CI ([#10](/Samsung/OpenSCP-Java/issues/10)
 - [ ] Create project avatar
