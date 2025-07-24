@@ -12,6 +12,7 @@
 - [ ] Make first release
 - [ ] Configure CI ([#10](/Samsung/OpenSCP-Java/issues/10))
 - [ ] Create project avatar
+- [ ] Configure options from the [Security](https://github.com/Samsung/OpenSCP-Java/security) page
 - [ ] Secure repository using GitHub tools - [link](https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories#secure-your-repository)
 - [ ] Investigate & configure relevant badges - [example project](https://github.com/Samsung/LPVS), [example tool](https://shields.io/) 
 - [ ] Investigate [LPVS](https://github.com/Samsung/LPVS) repository for more practices
@@ -30,6 +31,7 @@
 
 ## Infrastructure
 - [ ] Add code style check
+- [ ] Enable CodeQL check, fix issues
 
 ## Documentation
 - [ ] Ensure that README is understandable and easy to use for outside reader
