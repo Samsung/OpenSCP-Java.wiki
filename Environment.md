@@ -1,6 +1,21 @@
-# Requirements
+# Environment for library development
+
+## Requirements
 
 - Java 8
+  - It was decided to use Java 8 to maintain backward compatibility
+- Python 3.10
+
+## Build environment variables
+
+- JAVA_HOME - [string] points to the file system location where the JDK or JRE was installed
+- CLEAN - [boolean] clean Gradle project before build
+
+# Environment for library usage
+
+## Requirements
+
+- Java 8+
 - JCA cryptographic service [provider](https://docs.oracle.com/javase/8/docs/api/java/security/Provider.html) implementation that supports the following algorithms:
   - RSA
   - EC
@@ -25,7 +40,7 @@ import org.bouncycastle.jce.provider.BouncyCastleProvider;
 final SecurityDomainSession session = new SecurityDomainSession(connection, new BouncyCastleProvider());
 ```
 
-# Dependencies
+## Dependencies
 
 - Simple Logging Facade for Java ([SLF4J](https://www.slf4j.org/))
 
