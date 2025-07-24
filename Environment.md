@@ -9,7 +9,6 @@
 ## Build environment variables
 
 - JAVA_HOME - [string] points to the file system location where the JDK or JRE was installed
-- CLEAN - [boolean] clean Gradle project before build
 
 # Environment for library usage
 
