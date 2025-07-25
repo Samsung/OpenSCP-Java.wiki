@@ -34,6 +34,7 @@
 - [ ] Enable CodeQL check, fix issues
 
 ## Documentation
+- [ ] Fix warnings from JavaDoc generation
 - [ ] Ensure that README is understandable and easy to use for outside reader
 - [ ] Integrate diagrams into README or Wiki
 - [ ] Describe project files structure
