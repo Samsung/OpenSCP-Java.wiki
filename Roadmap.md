@@ -13,7 +13,7 @@
 - [ ] Configure CI ([#10](/Samsung/OpenSCP-Java/issues/10))
 - [ ] Create project avatar
 - [ ] Configure options from the [Security](https://github.com/Samsung/OpenSCP-Java/security) page
-- [ ] Investigate & configure relevant badges - [example project](https://github.com/Samsung/LPVS), [example tool](https://shields.io/) 
+- [ ] Investigate & configure relevant GitHub badges
 - [ ] Investigate [LPVS](https://github.com/Samsung/LPVS) repository for more practices
 
 ## Implementation
