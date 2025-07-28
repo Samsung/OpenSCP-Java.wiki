@@ -12,7 +12,7 @@
 - [ ] Configure CI ([#10](/Samsung/OpenSCP-Java/issues/10))
 - [ ] Make first release
 - [ ] Create project avatar
-- [ ] Configure options from the [Security](https://github.com/Samsung/OpenSCP-Java/security) page
+- [ ] Configure CodeQL analysis
 - [ ] Configure relevant GitHub badges
 
 
