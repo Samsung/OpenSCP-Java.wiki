@@ -38,3 +38,4 @@
 - [ ] Describe project files structure
 - [ ] Add README for developers
 - [ ] Add typical GitHub files - contributing guide, issue & PR  template, etc.
+- [ ] Extract features list from specification, mark implemented and not implemented
