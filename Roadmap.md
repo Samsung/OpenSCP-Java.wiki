@@ -32,6 +32,7 @@
 - [ ] Enable CodeQL check, fix issues
 
 ## Documentation
+- [ ] Link repositories one to another, link with SR Blog articles
 - [ ] Fix warnings from JavaDoc generation
 - [ ] Ensure that README is understandable and easy to use for outside reader
 - [ ] Integrate diagrams into README or Wiki
@@ -39,3 +40,4 @@
 - [ ] Add README for developers
 - [ ] Add typical GitHub files - contributing guide, issue & PR  template, etc.
 - [ ] Extract features list from specification, mark implemented and not implemented
+- [ ] X509 certificates & GP certificates & SCP11 test vectors: tips, scripts, manual
