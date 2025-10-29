@@ -11,7 +11,7 @@
 - [x] Fix minor inconsistencies ([#5](/Samsung/OpenSCP-Java/issues/5), [#6](/Samsung/OpenSCP-Java/issues/6), [#7](/Samsung/OpenSCP-Java/issues/7), [#8](/Samsung/OpenSCP-Java/issues/8), [#9](/Samsung/OpenSCP-Java/issues/9))
 - [x] Configure CI ([#10](/Samsung/OpenSCP-Java/issues/10))
 - [x] Make first release
-- [ ] Create project avatar
+- [x] Create project avatar
 - [ ] Configure relevant GitHub badges
 
 
@@ -24,7 +24,7 @@
 - [ ] SCP11: investigate & integrate "i" option usage
 
 ## Tests
-- [ ] Implement a simple test app (preferably in a separate repository)
+- [ ] Implement a simple Android test app
 - [ ] Implement negative unit tests
 
 ## Infrastructure
@@ -33,11 +33,11 @@
 
 ## Documentation
 - [ ] Link repositories one to another, link with SR Blog articles
-- [ ] Fix warnings from JavaDoc generation
 - [ ] Ensure that README is understandable and easy to use for outside reader
-- [ ] Integrate diagrams into README or Wiki
-- [ ] Describe project files structure
-- [ ] Add README for developers
-- [ ] Add typical GitHub files - contributing guide, issue & PR  template, etc.
 - [ ] Extract features list from specification, mark implemented and not implemented
+- [ ] Integrate diagrams into Wiki, add link in README
+- [ ] Describe project files structure
+- [ ] Fix warnings from JavaDoc generation
+- [ ] Add typical GitHub files - contributing guide, issue & PR  template, etc.
+- [ ] Add README for developers
 - [ ] X509 certificates & GP certificates & SCP11 test vectors: tips, scripts, manual
