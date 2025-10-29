@@ -16,6 +16,7 @@
 
 
 ## Implementation
+- [ ] Implement debug build for OpenSCP-Python unit tests
 - [ ] Add input parameters validation
 - [ ] Add received RAPDUs validation
 - [ ] Refactor & cleanup code, especially classes near the `initScp()` API
