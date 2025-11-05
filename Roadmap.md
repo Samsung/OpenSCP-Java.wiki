@@ -34,7 +34,28 @@
 
 ## Documentation
 - [ ] Link repositories one to another, link with SR Blog articles
-- [ ] Ensure that README is understandable and easy to use for outside reader
+    - [ ] Java - add link to Py in description and about
+    - [ ] Py - add link to Java in description
+
+- [ ] Ensure that the README is understandable and easy to use for an outside reader
+    - [ ] rename spec to features
+    - [ ] Known issues in docs
+    - [ ] add "License"
+    - [ ] add "Contributing"
+    - [ ] add guides for install and build (maybe as part of dev-guide)
+    - [ ] add security and code of conduct
+    - [ ] add dev-guide
+    - [ ] add dev-guide -> Architecture
+    - [ ] add dev-guide -> contributing guide
+    - [ ] add dev-guide -> Coding style
+    - [ ] add dev-guide -> Testing policy
+    - [ ] add dev-guide -> Code review requirements
+    - [ ] add dev-guide -> add API documentation instead of simple API link (use OpenAPI https://openapi-generator.tech/ for that)
+    - [ ] add user-guide
+    - [ ] move "usage example" to user-guide
+    - [ ] add dev-guide -> integration - examples how to integrate SCP packages
+    - [ ] add maven template to integration page
+
 - [ ] Extract features list from specification, mark implemented and not implemented
 - [ ] Integrate diagrams into Wiki, add link in README
 - [ ] Describe project files structure
